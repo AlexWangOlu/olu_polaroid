@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 author 'OULU'
 description 'Instant camera models, print props, character motion and Foley'
-version '1.0.0'
+version '1.0.1'
 files { 'stream/*.ytyp', 'audio/wav/*.wav' }
 data_file 'DLC_ITYP_REQUEST' 'stream/olu_polaroid.ytyp'
 data_file 'DLC_ITYP_REQUEST' 'stream/olu_film_models.ytyp'

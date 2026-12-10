@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 author 'OULU'
 description 'Instant photography, physical albums, world frames and camera shops'
-version '1.0.0'
+version '1.0.1'
 
 dependencies { '/onesync', 'oulu_camera_assets', 'ox_lib', 'oxmysql', 'qbx_core', 'ox_inventory', 'screenshot-basic' }
 shared_scripts { '@ox_lib/init.lua', 'locale.lua', 'config.lua' }

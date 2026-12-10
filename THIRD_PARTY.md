@@ -20,6 +20,10 @@ OULU changed scale, axes and origin, prepared game LODs and textures and exporte
 
 OULU changed scale, axes and origin, prepared game LODs and textures and exported the GEN8 drawable. Applies to `assets/oulu_camera_assets/stream/olu_cam_slr.ydr`, and the SLR entry in `assets/oulu_camera_assets/stream/olu_film_models.ytyp`.
 
+The gallery renders of the Pocket and SLR depict the credited CC BY models above. The in-game photographs and film samples depict GTA V gameplay.
+
+图集里的 Pocket 和 SLR 渲染图对应上方署名的 CC BY 模型。实机照片及冲印样片展示 GTA V 游戏画面。
+
 ## Redistribution · 再分发
 
 When sharing either CC BY model or a derivative, retain the credit, source and license links, and identify your changes. When distributing OULU code, include the MIT notice. The pack is independent of the camera manufacturers.
