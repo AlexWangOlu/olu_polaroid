@@ -1,0 +1,5 @@
+// Display segments and 3x5 legends, drawn directly on canvas. No font engine on the finder.
+const Segments=(()=>{const masks=[63,6,91,79,102,109,125,7,127,111],bars=[[1,0,4,1],[5,1,1,3],[5,5,1,3],[1,8,4,1],[0,5,1,3],[0,1,1,3],[1,4,4,1]];
+ const bits={A:0x2bea,B:0x6bae,C:0x7927,D:0x6b6e,E:0x79a7,F:0x79a4,H:0x5bed,I:0x7497,L:0x4927,M:0x5f6d,N:0x5fed,O:0x7b6f,P:0x7be4,R:0x6bad,S:0x79cf,T:0x7492,U:0x5b6f,V:0x5b6a,W:0x5bfd,X:0x5aad,'-':0x01c0,'+':0x05d0,'/':0x1250};
+ function text(c,str,x,y,k){for(const ch of str){if(/[0-9]/.test(ch)){bars.forEach(([a,b,w,h],i)=>{if(masks[+ch]&(1<<i))c.fillRect(x+a*k,y+b*k,w*k,h*k)});x+=8*k}else{const n=bits[ch]||0;for(let j=0;j<15;j++)if(n&(1<<(14-j)))c.fillRect(x+j%3*k*1.5,y+Math.floor(j/3)*k*1.65,k*1.5,k*1.65);x+=6*k}}}
+ function alerts(c,x,y,k,low,near){if(near){for(const [a,b,w,h] of [[0,10,3,6],[4,4,3,12],[8,1,3,15],[12,3,3,13],[16,6,3,11],[4,14,14,8]])c.fillRect(x+a*k,y+b*k,w*k,h*k);x+=28*k}if(low){c.strokeRect(x,y+7*k,23*k,12*k);c.fillRect(x+24*k,y+10*k,3*k,6*k);c.fillRect(x+3*k,y+10*k,4*k,6*k)}}return {text,alerts}})();

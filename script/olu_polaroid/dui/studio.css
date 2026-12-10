@@ -1,0 +1,31 @@
+#film-studio[hidden]{display:none}
+#film-studio{position:fixed;inset:0;display:grid;place-items:center;background:rgba(10,10,10,.38);z-index:80;font:500 clamp(14px,1.55vh,18px)/1.5 var(--instant-font);color:#f4f4f4}
+#film-studio *{box-sizing:border-box}
+.fs-panel{width:min(660px,88vw);max-height:80vh;display:flex;flex-direction:column;border:1px solid #4b4b4b;background:#1c1c1d;border-radius:22px;box-shadow:0 18px 80px #0007;overflow:hidden}
+.fs-panel header,.fs-panel nav,.fs-row,.fs-actions,.fs-check{display:flex;align-items:center;gap:10px}
+.fs-panel header{padding:24px 26px 16px;justify-content:space-between}
+.fs-panel h2{font-size:1.55em;line-height:1.2;margin:0}
+.fs-panel nav{padding:0 24px 15px;border-bottom:1px solid #414143}
+.fs-panel nav>:last-child{margin-left:auto}
+.fs-panel main{overflow:auto;scrollbar-width:thin;scrollbar-color:#666 transparent;padding:12px 24px}
+.fs-panel button,.fs-panel input,.fs-panel select{font:inherit;border:1px solid #505053;border-radius:9px;background:#2b2b2d;color:inherit;padding:7px 12px}
+.fs-panel button{cursor:pointer;font-weight:700;white-space:nowrap}
+.fs-panel button:hover{background:#444446}
+.fs-panel button.fs-primary{background:#f1f1ef;color:#191919;border-color:#eee}
+.fs-panel button.fs-primary:hover{background:white}
+.fs-panel :focus-visible{outline:2px solid #fff;outline-offset:2px}
+.fs-panel button:disabled,.fs-panel input:disabled{opacity:.38;cursor:default}
+#film-studio[aria-busy=true] main,#film-studio[aria-busy=true] nav{pointer-events:none}
+.fs-row{padding:12px 0;border-bottom:1px solid #363638}
+.fs-row img{width:46px;height:46px;object-fit:contain}
+.fs-info,.fs-check{margin-right:auto}
+.fs-info strong,.fs-info small,.fs-field span{display:block}
+.fs-info small,.fs-field span,.fs-actions small,.fs-panel nav span,.fs-empty{color:#bcbcbc;font-size:.85em}
+.fs-actions{justify-content:flex-end;padding:14px 0 3px}
+.fs-panel footer{padding:0 24px 14px;color:#e3e3e2}
+.fs-panel footer:not(:empty){padding-top:10px;border-top:1px solid #414143}
+.fs-fields{display:grid;grid-template-columns:1.5fr 1fr;gap:12px;margin-bottom:12px}
+.fs-field input,.fs-field select{width:100%;margin-top:4px}
+.fs-row input[type=number]{width:100px;text-align:right}
+.fs-check input{accent-color:white}
+.fs-panel .fs-empty{padding:24px 0;text-align:center}

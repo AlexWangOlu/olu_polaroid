@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS olu_film_packs (
+ citizen VARCHAR(64) PRIMARY KEY, stock VARCHAR(8) NOT NULL DEFAULT '600C', remaining TINYINT UNSIGNED NOT NULL DEFAULT 8, pending CHAR(36) NULL, last_photo CHAR(36) NULL
+) ENGINE=InnoDB;
+CREATE TABLE IF NOT EXISTS olu_film_prints (
+ id CHAR(36) PRIMARY KEY, author VARCHAR(64) NOT NULL, stock VARCHAR(8) NOT NULL, frame_id VARCHAR(16) NOT NULL, ev TINYINT NOT NULL, taken_at BIGINT UNSIGNED NOT NULL, duration_ms INT UNSIGNED NOT NULL,
+ location ENUM('slot','claiming','item','wall') NOT NULL DEFAULT 'slot', bucket INT NULL, x DOUBLE NULL,y DOUBLE NULL,z DOUBLE NULL,nx FLOAT NULL,ny FLOAT NULL,nz FLOAT NULL,
+ INDEX by_author(author,taken_at), INDEX walls(location,bucket,x,y)
+) ENGINE=InnoDB;
+
+ALTER TABLE olu_film_prints ADD COLUMN IF NOT EXISTS camera_model VARCHAR(12) NOT NULL DEFAULT 'classic', ADD COLUMN IF NOT EXISTS film_look TINYINT UNSIGNED NOT NULL DEFAULT 0;

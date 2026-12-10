@@ -1,0 +1,18 @@
+#ink-editor {position:fixed;inset:0;z-index:21;display:grid;place-items:center;background:rgba(17,17,17,.85);font:14px var(--instant-font);color:white}
+#ink-editor[hidden]{display:none}
+.ink-layout{display:flex;align-items:center;gap:clamp(16px,2vw,32px);margin-left:min(7vw,90px)}
+.ink-paper{box-sizing:border-box;width:min(61vh,40vw);background:#f2eee4;color:#444;box-shadow:0 10px 35px #0007}
+.ink-paper[data-frame=graphite]{background:#292c2b;color:#ddd}.ink-paper[data-frame=cream]{background:#f5dfbd}
+.ink-paper canvas{display:block;width:100%;height:auto;touch-action:none;cursor:crosshair;background:#e9e3d9}
+.ink-tools fieldset + fieldset{margin-top:12px}
+.ink-tools{box-sizing:border-box;background:#1d1d1d;border:1px solid #ffffff26;border-radius:20px;padding:20px;width:clamp(198px,20vw,270px)}
+.ink-tools h2{font-size:19px;margin:0 0 16px}.ink-tools label,.ink-tools legend{font-size:13px}
+.ink-tools label{display:block;margin-bottom:13px}.ink-tools input{box-sizing:border-box;display:block;margin-top:5px;width:100%;min-width:0;padding:8px 9px;border:1px solid #fff3;border-radius:8px;background:#303030;color:white;font:inherit;color-scheme:dark}
+.ink-date{display:flex;align-items:center;gap:5px}.ink-date button{margin-top:5px;white-space:nowrap}
+.ink-tools fieldset{padding:0;margin:0;border:0;display:flex;gap:5px;flex-wrap:wrap}.ink-tools legend{margin-bottom:6px}
+.ink-tools button{border:1px solid transparent;background:#ffffff15;color:white;padding:7px 9px;border-radius:10px;font:inherit;font-size:12px;cursor:pointer}
+.ink-tools button[aria-pressed=true]{border-color:white}.ink-tools :disabled{opacity:.5}
+.ink-tools footer{display:flex;gap:6px;justify-content:flex-end;margin-top:16px}.ink-tools [type=submit]{color:#151515;background:white}
+.ink-tools p{font-size:12px;margin:8px 0 0;color:#ccc}.ink-tools p:empty{display:none}
+@media(max-width:950px){.ink-layout{margin-left:16vw;gap:12px}.ink-paper{width:min(46vh,34vw)}.ink-tools{padding:13px}}
+@media(max-height:520px){.ink-tools h2{margin-bottom:8px}.ink-tools label{margin-bottom:8px}.ink-tools{padding:12px}}
